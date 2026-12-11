@@ -4,7 +4,7 @@ int main()
 {
     // Input size of array
     int nums1Size,val;
-    printf("Enter nums1 size");
+    printf("Enter nums1 size\n");
     scanf("%d",&nums1Size);
     // Create array
     int nums[nums1Size];
